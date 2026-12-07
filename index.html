@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Hour Divers - Dahab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true"></span>
+      <span data-i18n="brand">Blue Hour Divers</span>
+    </a>
+    <nav class="nav">
+      <a href="#trips" data-i18n="navTrips">Trips</a>
+      <a href="#prices" data-i18n="navPrices">Prices</a>
+      <a href="#book" data-i18n="navBook">Book</a>
+    </nav>
+    <button id="lang" class="lang" type="button" aria-label="Switch language">العربية</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="kicker" data-i18n="kicker">Dahab, South Sinai</p>
+        <h1 data-i18n="heroTitle">Learn to dive where the reef starts at the shore.</h1>
+        <p class="lede" data-i18n="heroLede">Small groups, patient instructors, and the same dive sites the big boats rush past. Courses in Arabic and English.</p>
+        <div class="cta">
+          <a class="btn" href="#book" data-i18n="ctaPrimary">Book a try dive</a>
+          <a class="btn ghost" href="#prices" data-i18n="ctaSecondary">See prices</a>
+        </div>
+        <ul class="facts">
+          <li><strong data-i18n="fact1n">3</strong><span data-i18n="fact1">divers per instructor</span></li>
+          <li><strong data-i18n="fact2n">20+</strong><span data-i18n="fact2">years on this coast</span></li>
+          <li><strong data-i18n="fact3n">2</strong><span data-i18n="fact3">languages, same course</span></li>
+        </ul>
+      </div>
+      <div class="heroCard">
+        <p class="badge" data-i18n="badge">Next boat</p>
+        <p class="boat" data-i18n="boatTime">Tomorrow, 8:30 am</p>
+        <p class="boatSub" data-i18n="boatSub">Lighthouse reef, two dives, back by 3 pm.</p>
+        <ul class="checks">
+          <li data-i18n="check1">Gear included</li>
+          <li data-i18n="check2">Photos from the dive</li>
+          <li data-i18n="check3">No experience needed</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="trips" class="wrap section">
+    <h2 data-i18n="tripsTitle">Three ways to get in the water</h2>
+    <div class="cards">
+      <article class="card">
+        <h3 data-i18n="trip1Title">Try dive</h3>
+        <p data-i18n="trip1Body">One morning, one dive, an instructor holding your hand the whole way. The cheapest way to find out if this is for you.</p>
+        <span class="tag" data-i18n="trip1Tag">Half day</span>
+      </article>
+      <article class="card">
+        <h3 data-i18n="trip2Title">Open Water course</h3>
+        <p data-i18n="trip2Body">Four days, four open water dives, theory in the evening. You leave with a licence you can use anywhere in the world.</p>
+        <span class="tag" data-i18n="trip2Tag">Four days</span>
+      </article>
+      <article class="card">
+        <h3 data-i18n="trip3Title">Guided reef dives</h3>
+        <p data-i18n="trip3Body">Already certified? Join the morning boat and let us show you the canyon, the blue hole and the quiet sites in between.</p>
+        <span class="tag" data-i18n="trip3Tag">Per dive</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="prices" class="wrap section">
+    <h2 data-i18n="pricesTitle">Prices, no surprises</h2>
+    <div class="tableWrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="colItem">What</th>
+            <th data-i18n="colTime">How long</th>
+            <th data-i18n="colPrice">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td data-i18n="row1a">Try dive</td><td data-i18n="row1b">Half day</td><td>€ 45</td></tr>
+          <tr><td data-i18n="row2a">Open Water course</td><td data-i18n="row2b">Four days</td><td>€ 320</td></tr>
+          <tr><td data-i18n="row3a">Guided dive, certified</td><td data-i18n="row3b">One dive</td><td>€ 30</td></tr>
+          <tr><td data-i18n="row4a">Gear rental</td><td data-i18n="row4b">Per day</td><td>€ 12</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" data-i18n="priceNote">Prices are per person. Gear and insurance are already in the course price.</p>
+  </section>
+
+  <section id="book" class="wrap section">
+    <div class="bookCard">
+      <h2 data-i18n="bookTitle">Book a place</h2>
+      <form id="form" novalidate>
+        <div class="fields">
+          <label><span data-i18n="fName">Your name</span>
+            <input id="name" type="text" maxlength="50" autocomplete="name">
+          </label>
+          <label><span data-i18n="fPhone">Phone or WhatsApp</span>
+            <input id="phone" type="tel" maxlength="20" inputmode="tel" placeholder="+20 100 000 0000">
+          </label>
+          <label><span data-i18n="fDate">Date</span>
+            <input id="date" type="date">
+          </label>
+          <label><span data-i18n="fTrip">Which trip</span>
+            <select id="trip">
+              <option value="try" data-i18n="trip1Title">Try dive</option>
+              <option value="course" data-i18n="trip2Title">Open Water course</option>
+              <option value="guided" data-i18n="trip3Title">Guided reef dives</option>
+            </select>
+          </label>
+        </div>
+        <p class="error" id="error" role="alert"></p>
+        <button class="btn" type="submit" data-i18n="submit">Send request</button>
+        <p class="done" id="done" hidden data-i18n="done">Got it. We will reply on WhatsApp within a few hours.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p data-i18n="foot">Blue Hour Divers, Dahab. A demo page built for my portfolio.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
